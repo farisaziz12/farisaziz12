@@ -1,6 +1,6 @@
 # Hey, I’m Faris 👋
 
-I’m a Senior Software Engineer at [Netlify](https://github.com/netlify). Before Netlify, I was a Staff Frontend Engineer at Smallpdf, where I worked on checkout, payments and subscriptions.
+I’m a Senior Software Engineer at [Netlify](https://github.com/netlify). Before Netlify, I was a Staff Product Engineer at [Smallpdf](smallpdf.com), where I worked on checkout, payments and subscriptions.
 
 I co-founded and lead [ZurichJS](https://zurichjs.com/), where we run meetups, workshops and [ZurichJS Conf](https://conf.zurichjs.com/).
 
